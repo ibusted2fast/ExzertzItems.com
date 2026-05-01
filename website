@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Arc Raiders Item Shop</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f1115;
+color: #f2f2f2;
+}
+
+header {
+padding: 35px 20px;
+text-align: center;
+background: linear-gradient(135deg, #1b1f2a, #2d342f);
+}
+
+header h1 {
+margin: 0;
+font-size: 36px;
+}
+
+header p {
+color: #b8b8b8;
+margin-top: 10px;
+}
+
+.container {
+max-width: 1100px;
+margin: auto;
+padding: 25px;
+}
+
+.notice {
+background: #1c222b;
+border-left: 4px solid #69d37b;
+padding: 15px;
+margin-bottom: 25px;
+border-radius: 6px;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+gap: 18px;
+}
+
+.card {
+background: #181b22;
+border: 1px solid #2c313d;
+border-radius: 10px;
+padding: 18px;
+}
+
+.card h3 {
+margin-top: 0;
+color: #ffffff;
+}
+
+.tag {
+display: inline-block;
+background: #2d3a2f;
+color: #8fff9d;
+padding: 5px 9px;
+border-radius: 20px;
+font-size: 13px;
+margin-bottom: 10px;
+}
+
+.card p {
+color: #c7c7c7;
+line-height: 1.4;
+}
+
+.button {
+display: inline-block;
+margin-top: 10px;
+padding: 10px 14px;
+background: #69d37b;
+color: #0f1115;
+text-decoration: none;
+font-weight: bold;
+border-radius: 6px;
+}
+
+footer {
+text-align: center;
+color: #777;
+padding: 25px;
+font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Arc Raiders Item Shop</h1>
+<p>Weapons • Utility • Heals • Blueprints • Augments</p>
+</header>
+
+<div class="container">
+
+<div class="notice">
+All orders are handled through our ticket system. Open a ticket, list what you want, and wait for confirmation.
+</div>
+
+<h2>Weapons</h2>
+<div class="grid">
+<div class="card">
+<span class="tag">Level 4</span>
+<h3>Bobcat</h3>
+<p>Max durability with premium attachments.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+
+<div class="card">
+<span class="tag">Level 4</span>
+<h3>Venator</h3>
+<p>Fully upgraded and ready for raids.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+
+<div class="card">
+<span class="tag">Level 4</span>
+<h3>Vulcano</h3>
+<p>Max durability with best available setup.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+
+<div class="card">
+<span class="tag">Level 4</span>
+<h3>Il Toro</h3>
+<p>Heavy-hitting weapon option.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+</div>
+
+<h2>Utility & Heals</h2>
+<div class="grid">
+<div class="card">
+<h3>Utility Grenades</h3>
+<p>Trigger grenades, smokes, showstoppers, and deadlines.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+
+<div class="card">
+<h3>Heals</h3>
+<p>Herbal bandages and other useful healing supplies.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+</div>
+
+<h2>Blueprints & Augments</h2>
+<div class="grid">
+<div class="card">
+<h3>Blueprints</h3>
+<p>Ask what is currently available through a ticket.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+
+<div class="card">
+<h3>24-Slot Augments</h3>
+<p>Looting MK3 and other high-value augment options.</p>
+<a class="button" href="#">Open Ticket</a>
+</div>
+</div>
+
+</div>
+
+<footer>
+Fan-run trading catalog. Not affiliated with Arc Raiders or its developers.
+</footer>
+
+</body>
+</html>
+
